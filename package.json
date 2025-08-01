@@ -1,6 +1,6 @@
 {
 	"name": "spatialaudio.js",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "A simple 2D spatial audio interface for JS",
 	"author": "Codezilluh",
 	"license": "MIT",
